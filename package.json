@@ -1,0 +1,45 @@
+{
+  "name": "ts_jsx_repo",
+  "version": "1.0.0",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/viatoris-sudo/ts_jsx_repo/issues"
+  },
+  "homepage": "https://github.com/viatoris-sudo/ts_jsx_repo#readme",
+  "description": "Тестовый монорепозиторий. Проверяют сторибук и разработку компонентов в изоляции.",
+  "main": "index.js",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
+  },
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/viatoris-sudo/ts_jsx_repo.git"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^7.3.10",
+    "@mui/material": "^7.3.10",
+    "@mui/system": "^7.3.10",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "tss-react": "^4.9.20"
+  },
+  "devDependencies": {
+    "@storybook/addon-a11y": "^10.3.5",
+    "@storybook/addon-docs": "^10.3.5",
+    "@storybook/addon-onboarding": "^10.3.5",
+    "@storybook/addon-webpack5-compiler-swc": "^4.0.3",
+    "@storybook/react-webpack5": "^10.3.5",
+    "prop-types": "^15.8.1",
+    "storybook": "^10.3.5"
+  }
+}
